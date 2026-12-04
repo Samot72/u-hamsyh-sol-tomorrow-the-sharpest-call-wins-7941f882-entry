@@ -10,7 +10,7 @@ Entry for [SOL Tomorrow: The Sharpest Call Wins](https://make.fun/c/u-hamsyh-sol
 
 > SOL closes tomorrow at $68-$70. After flushing to $62.85 and reclaiming $65.75 (+4% in 24h), dip buyers defend the low and momentum carries SOL toward the $70.68 daily high; invalid if SOL closes below $63.
 
-**213 characters**, two sentences, inside the 1–300 gate.
+**206 characters**, two sentences, inside the 1–300 gate.
 
 Why this call: it names a tight range ($68-$70), a real driver (the $62.85 flush was bought, SOL reclaimed $65.75 with +4% in 24h, so dip buyers defend the low and momentum points at the $70.68 daily high), and an invalidation a reader can actually check (a close below $63 kills the thesis). Live reference price: SOL $65.75 at 19:59 WIB, 4 Dec 2026 (CoinGecko; day range $62.61-$70.68).
 
