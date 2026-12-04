@@ -20,7 +20,8 @@ if (chars < 1 || chars > 300) {
   throw new Error(`entry is ${chars} characters, outside the 1-300 gate`);
 }
 if (!ENTRY.trim()) throw new Error("entry is blank");
-if (ENTRY.split(/[.!?]/).filter((s) => s.trim()).length > 2) {
+const sentenceEnds = ENTRY.match(/[.!?](\s+[A-Z]|$)/g) ?? [];
+if (sentenceEnds.length > 2) {
   throw new Error("entry must be one or two sentences");
 }
 
